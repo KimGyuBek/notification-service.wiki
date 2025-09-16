@@ -12,7 +12,6 @@
 
 ## [트러블 슈팅]
 
-- [서비스 추가로 인한 운영 서버 다운](서비스-추가로-인한-운영-서버-다운-트러블-슈팅)
 - [Swagger UI와 ResponseBodyAdvice 충돌 문제 트러블 슈팅](Swagger-UI와-ResponseBodyAdvice-충돌-문제-트러블-슈팅)
 
 

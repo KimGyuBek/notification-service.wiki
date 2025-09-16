@@ -1,5 +1,3 @@
-# Swagger UI와 ResponseBodyAdvice 충돌 문제 해결
-
 ## 문제 상황
 
 ### 1. 증상
