@@ -59,7 +59,7 @@ OpenAPI JSON → ResponseBodyAdvice → ApiResponse<OpenAPI JSON> → ByteArrayH
 - AbstractJackson2HttpMessageConverter 기반일 때만 Advice가 동작하도록 범위 축소.
 - HTML/바이너리 컨버터와의 구조적 충돌 제거.
 
-### 2. 경로 제외 
+### 2. 경로 제외
 
 - 다음 경로는 그냥 통과
     - `/actuator`
@@ -155,8 +155,7 @@ curl -v http://localhost:8081/v3/api-docs
 curl -v http://localhost:8081/swagger-ui.html
 ```
 
-## 3. 관련 파일
-
-- `ResponseWrapperAdvice.java`: ResponseBodyAdvice 구현
-- `OpenApiConfig.java`: Swagger 설정
-- `SecurityConfig.java`: Security 설정에서 Swagger 경로 허용
+> 관련 파일
+> - `ResponseWrapperAdvice.java`: ResponseBodyAdvice 구현
+> - `OpenApiConfig.java`: Swagger 설정
+> - `SecurityConfig.java`: Security 설정에서 Swagger 경로 허용
