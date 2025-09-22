@@ -19,7 +19,7 @@ at org.springframework.http.converter.AbstractHttpMessageConverter.
 write(AbstractHttpMessageConverter.java:210)
 ```
 
-## 2. 원인 분석
+## 원인 분석
 
 ### 1. ResponseBodyAdvice가 모든 응답을 래핑
 
