@@ -1,12 +1,12 @@
 ## 문제 상황
 
-### 1. 증상
+### 증상
 
 - `http://localhost:8081/swagger-ui.html` 접근 시 ClassCastException 발생
 - 에러 메시지: `class com.threadly.notification.commons.response.ApiResponse cannot be cast to class [B`
 - Swagger UI가 정상적으로 로드되지 않음
 
-#### 에러 로그
+### 에러 로그
 
 ```text
 java.lang.ClassCastException:
